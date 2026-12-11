@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-arabic: "Amiri", "Times New Roman", serif;
+  --color-emerald-deep: #064e3b;
+  --color-emerald-rich: #04392b;
+  --color-gold-warm: #d97706;
+  --color-gold-bright: #f59e0b;
+  --color-cream-canvas: #fffbeb;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-arabic {
+    font-family: var(--font-arabic);
+    direction: rtl;
+  }
+}
+
+.desktop-islamic-backdrop {
+  background-color: #ece6d8;
+  background-image:
+    radial-gradient(circle at 18% 20%, rgba(6, 78, 59, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 82% 80%, rgba(217, 119, 6, 0.09) 0%, transparent 45%),
+    url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23064E3B' stroke-opacity='0.055' stroke-width='1'%3E%3Cpath d='M40 6L49.9 30.1L74 40L49.9 49.9L40 74L30.1 49.9L6 40L30.1 30.1Z'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3Ccircle cx='40' cy='40' r='8'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.cream-paper-pattern {
+  background-color: #fffbeb;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.07) 0%, transparent 55%),
+    url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D97706' stroke-opacity='0.06' stroke-width='0.75'%3E%3Cpath d='M32 4L39.5 24.5L60 32L39.5 39.5L32 60L24.5 39.5L4 32L24.5 24.5Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-disc-spin {
+  animation: slowSpin 7s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-disc-spin {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
