@@ -46,7 +46,7 @@ export function BottomNav() {
   return (
     <nav
       aria-label="Navigasi Undangan"
-      className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] z-40 bg-[#042F24]/95 backdrop-blur-md border-t border-[#F59E0B]/35 shadow-[0_-6px_24px_rgba(0,0,0,0.22)]"
+      className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-none md:max-w-md z-40 bg-[#042F24]/95 backdrop-blur-md border-t border-[#F59E0B]/35 shadow-[0_-6px_24px_rgba(0,0,0,0.22)]"
     >
       <div className="grid grid-cols-3 items-center h-[58px] px-2">
         {NAV_ITEMS.map((item) => {

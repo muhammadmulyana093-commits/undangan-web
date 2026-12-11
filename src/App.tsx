@@ -96,8 +96,8 @@ export default function App() {
 
   return (
     <div className="min-h-screen desktop-islamic-backdrop">
-      {/* Mobile-First Centered Frame */}
-      <div className="max-w-[480px] mx-auto min-h-screen shadow-2xl relative overflow-x-hidden bg-[#FFFBEB]">
+      {/* Full-Bleed Mobile Frame, Centered Card on Desktop */}
+      <div className="w-full max-w-none md:max-w-md mx-auto min-h-screen md:shadow-2xl relative overflow-x-hidden bg-[#FFFBEB]">
         {isGeneratorMode ? (
           <GuestGeneratorView onBackToInvitation={switchToInvitation} />
         ) : (

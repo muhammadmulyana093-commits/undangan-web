@@ -115,7 +115,7 @@ export function FloatingAudioPlayer({
       />
 
       {showButton && (
-        <div className="fixed top-3.5 left-1/2 -translate-x-1/2 w-full max-w-[480px] z-40 pointer-events-none flex justify-end px-3.5">
+        <div className="fixed top-3.5 left-1/2 -translate-x-1/2 w-full max-w-none md:max-w-md z-40 pointer-events-none flex justify-end px-3.5">
           <button
             type="button"
             onClick={onToggle}

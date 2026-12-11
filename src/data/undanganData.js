@@ -43,16 +43,16 @@ export const undanganData = {
 
   // Detail Jadwal, Lokasi & Google Calendar
   acara: {
-    // Format ISO 8601 untuk Countdown Real-time: 20 Desember 2026 pukul 09:00 WIB
-    targetIso: '2026-12-20T09:00:00+07:00',
+    // Format ISO 8601 untuk Countdown Real-time: 20 Desember 2026 pukul 11:00 WIB
+    targetIso: '2026-12-20T11:00:00+07:00',
     hariTanggal: 'Minggu, 20 Desember 2026',
     tanggalHijriah: '10 Rajab 1448 H',
-    waktuAcara: 'Pukul 09:00 S/D selesai',
+    waktuAcara: 'Pukul 11:00 S/D selesai',
     sesi: [
       {
         id: 'walimatul-khitan',
         nama: 'Tasyakuran & Walimatul Khitan',
-        waktu: 'Pukul 09:00 S/D selesai',
+        waktu: 'Pukul 11:00 S/D selesai',
         keterangan:
           'Pembacaan doa syukuran khitanan, ramah tamah, dan silaturahmi bersama keluarga serta tamu undangan.',
       },
@@ -66,8 +66,8 @@ export const undanganData = {
       'https://www.google.com/maps?q=Jl.+Rawa+Elok+No.+10A+Balekambang,+Jakarta+Timur&output=embed',
     kalender: {
       judul: 'Walimatul Khitan Rizki Maulana Sofyan',
-      mulaiUtc: '20261220T020000Z', // 09:00 WIB (UTC+7)
-      selesaiUtc: '20261220T070000Z', // 14:00 WIB (UTC+7)
+      mulaiUtc: '20261220T040000Z', // 11:00 WIB (UTC+7)
+      selesaiUtc: '20261220T090000Z', // 16:00 WIB (UTC+7)
       deskripsi:
         'Undangan Walimatul Khitan Rizki Maulana Sofyan, anak ke-2 Bapak Sopan & Ibu Dede (Derisha).',
       lokasi: 'Jl. Rawa Elok No. 10A Balekambang, Jakarta Timur',
@@ -153,7 +153,7 @@ export const undanganData = {
 
   // Template Pesan Undangan WhatsApp untuk Mode Generator Tuan Rumah
   templatePesanWa: ({ namaTamu, linkUndangan }) =>
-    `Assalamu'alaikum Wr. Wb.\n\nKepada Yth. *${namaTamu}*,\n\nTanpa mengurangi rasa hormat, perkenankan kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara syukuran *Walimatul Khitan* putra tercinta kami:\n\n*Rizki Maulana Sofyan*\nAnak ke-2 Bapak Sopan & Ibu Dede (Derisha)\n\n📅 Minggu, 20 Desember 2026\n🕘 Pukul 09:00 S/D selesai\n📍 Jl. Rawa Elok No. 10A Balekambang, Jakarta Timur\n\nInformasi lengkap acara & peta lokasi dapat diakses melalui tautan berikut:\n${linkUndangan}\n\nMerupakan suatu kehormatan apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu. Terima kasih.\n\nWassalamu'alaikum Wr. Wb.`,
+    `Assalamu'alaikum Wr. Wb.\n\nKepada Yth. *${namaTamu}*,\n\nTanpa mengurangi rasa hormat, perkenankan kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara syukuran *Walimatul Khitan* putra tercinta kami:\n\n*Rizki Maulana Sofyan*\nAnak ke-2 Bapak Sopan & Ibu Dede (Derisha)\n\n📅 Minggu, 20 Desember 2026\n🕘 Pukul 11:00 S/D selesai\n📍 Jl. Rawa Elok No. 10A Balekambang, Jakarta Timur\n\nInformasi lengkap acara & peta lokasi dapat diakses melalui tautan berikut:\n${linkUndangan}\n\nMerupakan suatu kehormatan apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu. Terima kasih.\n\nWassalamu'alaikum Wr. Wb.`,
 };
 
 /**
